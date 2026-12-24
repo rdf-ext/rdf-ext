@@ -22,4 +22,10 @@ describe('fetch', () => {
 
     strictEqual(res.headers.get('content-type'), 'application/n-triples')
   })
+
+  it('should ignore the case of the file extension', async () => {
+    const res = await fetch(new URL('support/uppercase.NT', import.meta.url))
+
+    strictEqual(res.headers.get('content-type'), 'application/n-triples')
+  })
 })
