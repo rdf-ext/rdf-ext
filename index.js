@@ -7,6 +7,7 @@ import TermMapFactory from '@rdfjs/term-map/Factory.js'
 import TermSetFactory from '@rdfjs/term-set/Factory.js'
 import TraverserFactory from '@rdfjs/traverser/Factory.js'
 import GrapoiFactory from 'grapoi/Factory.js'
+import DatatypesFactory from 'rdf-datatypes/Factory.js'
 import DataFactory from './DataFactory.js'
 import DatasetFactory from './DatasetFactory.js'
 import FetchFactory from './FetchFactory.js'
@@ -15,6 +16,7 @@ import FormatsFactory from './FormatsFactory.js'
 const defaultEnv = new Environment([
   DataFactory,
   DatasetFactory,
+  DatatypesFactory,
   FetchFactory,
   FormatsFactory,
   GrapoiFactory,
@@ -31,6 +33,7 @@ export default defaultEnv
 export {
   DataFactory,
   DatasetFactory,
+  DatatypesFactory,
   Environment,
   FetchFactory,
   FormatsFactory,

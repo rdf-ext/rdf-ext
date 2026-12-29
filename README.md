@@ -39,7 +39,16 @@ The following factories are included in the environment:
 
 The package contains experimental features which may break or be removed without being covered in the semantic versioning:
 
+- [DatatypesFactory](https://github.com/rdf-ext/rdf-datatypes)
 - [ScoreFactory](https://github.com/rdfjs-base/score/#factory)
+
+The `literals` feature of the DatatypesFactory checks, converts and compares literals:
+
+```javascript
+const term = rdf.literals.fromValue(42) // "42"^^xsd:integer
+
+rdf.literals.toValue(term) // 42
+```
 
 ## Documentation & examples
 
